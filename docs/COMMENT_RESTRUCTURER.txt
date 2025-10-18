@@ -1,0 +1,64 @@
+================================================================================
+  RESTRUCTURATION DU PROJET YANGOO
+  Séparation Frontend/Backend pour plus de clarté
+================================================================================
+
+📋 CE QUE LE SCRIPT VA FAIRE:
+
+Actuellement:
+  yangoo/
+  ├── src/ (frontend)
+  ├── server/ (backend)
+  └── ...
+
+Après restructuration:
+  react native/
+  ├── yangoo-client/ (frontend uniquement)
+  └── yangoo-server/ (backend uniquement)
+
+================================================================================
+
+🚀 COMMENT FAIRE:
+
+1. FERME tous les éditeurs (VS Code, etc.)
+
+2. Ouvre PowerShell dans ce dossier:
+   Clique droit > "Ouvrir dans le terminal"
+
+3. Lance le script:
+   .\RESTRUCTURE.ps1
+
+4. Confirme avec "o" quand demandé
+
+5. Attends la fin (copie des fichiers)
+
+================================================================================
+
+✅ APRÈS LA RESTRUCTURATION:
+
+Terminal 1 - Démarrer le backend:
+  cd ..\yangoo-server
+  npm install
+  npm start
+
+Terminal 2 - Démarrer le frontend:
+  cd ..\yangoo-client
+  npm install
+  npm start
+
+================================================================================
+
+⚠️  IMPORTANT:
+
+- Le script COPIE les fichiers (ne supprime rien)
+- L'ancien dossier "yangoo" reste en place
+- Teste que tout fonctionne avant de le supprimer
+- Si problème: restaure depuis l'ancien dossier
+
+================================================================================
+
+📚 DOCUMENTATION COMPLÈTE:
+
+Lis NOUVELLE_STRUCTURE.md pour tous les détails
+
+================================================================================

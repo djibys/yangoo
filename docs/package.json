@@ -1,0 +1,38 @@
+{
+  "name": "yangoo-api",
+  "version": "1.0.0",
+  "description": "API backend pour l'application Yangoo - Gestion des profils, historiques et itinéraires",
+  "main": "index.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "test": "node --test",
+    "seed": "node scripts/seed.js",
+    "check": "node scripts/check-mongo.js"
+  },
+  "keywords": [
+    "yangoo",
+    "api",
+    "express",
+    "mongodb",
+    "maps",
+    "routes"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
